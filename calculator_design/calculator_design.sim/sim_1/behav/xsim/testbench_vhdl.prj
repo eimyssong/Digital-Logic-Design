@@ -1,0 +1,15 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../calculator_design.srcs/sources_1/new/Adder.vhd" \
+"../../../../calculator_design.srcs/sources_1/new/FullAdder.vhd" \
+"../../../../calculator_design.srcs/sources_1/new/Multiplier.vhd" \
+"../../../../calculator_design.srcs/sources_1/new/Subtractor.vhd" \
+"../../../../../../Downloads/TopFile.vhd" \
+"../../../../calculator_design.srcs/sources_1/new/controller.vhd" \
+"../../../../calculator_design.srcs/sources_1/new/conver.vhd" \
+"../../../../calculator_design.srcs/sources_1/new/encoder.vhd" \
+"../../../../../../Downloads/myseven_segments.vhd" \
+"../../../../calculator_design.srcs/sim_1/new/TB2.vhd" \
+
+# Do not sort compile order
+nosort
